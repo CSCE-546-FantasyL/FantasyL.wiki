@@ -13,7 +13,7 @@ Team members
 Declaration of contributions of each team members  
 Motivation (copied and improved from proposal is ok.)  
 Major functions implemented  
-Snapshots of the UI pages.
+Snapshots of the UI pages.  
 Video Link of final Demo.  
   
 ### Code Submission  
